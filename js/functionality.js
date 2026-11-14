@@ -359,7 +359,7 @@ function evaluateHand(iteration, gameStep) {
 */
 
     if (gameStep === 2) {
-        handState.cardsArr = [state.communityCards[1], state.communityCards[2], playersHands[iteration][0], playersHands[iteration][1]];
+        handState.cardsArr = [state.communityCards[0], state.communityCards[1], state.communityCards[2], playersHands[iteration][0], playersHands[iteration][1]];
     }
     if (gameStep === 3) {
         handState.cardsArr = [state.communityCards[0], state.communityCards[1], state.communityCards[2], state.communityCards[3], playersHands[iteration][0], playersHands[iteration][1]];
